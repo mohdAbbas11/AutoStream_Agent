@@ -19,9 +19,6 @@ pip install -r requirements.txt
 
 Set up your API keys by editing the `.env` file. You can use either OpenAI's GPT-4o-mini OR a Hugging Face open-source model:
 ```env
-# To use GPT-4o-mini (as requested), add your OpenAI API key here:
-OPENAI_API_KEY="sk-your-openai-api-key"
-
 # To use an open-source model via Hugging Face, add your Hugging Face API key here:
 HF_TOKEN="hf_your_huggingface_token"
 ```
