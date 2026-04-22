@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-google-genai
+langgraph
+faiss-cpu
+langchain-community
+python-dotenv
+fastapi
+uvicorn
